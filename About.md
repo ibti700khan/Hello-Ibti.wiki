@@ -1,1 +1,2 @@
-![](https://web.facebook.com/photo.php?fbid=1073912269309166&set=a.150324561667946.28579.100000712101394&type=3&theater)
+
+![](https://github.com/ibti700khan/Hello-Ibti.wiki.git)
